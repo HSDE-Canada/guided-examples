@@ -1,0 +1,13 @@
+# Ignore future changes for weeks that should stay hidden until needed.
+# Week 1 is intentionally not ignored.
+week-02-logic-conditionals-user-input/
+week-03-arrays-objects-loops-rendering/
+week-04-apis-external-data/
+week-05-servers-backend-logic/
+week-06-databases/
+
+# Local dependencies and generated files
+node_modules/
+*.db
+.env
+.DS_Store
